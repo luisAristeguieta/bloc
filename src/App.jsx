@@ -1,17 +1,17 @@
 import { useState } from 'react'
-import './App.css'
+import './index.css';
 import Header from './components/Header';
 import ListaNoticias from './components/ListaNoticias';
 
 function App() {
     return (
-        <div>
+        <div className="app">
             <Header />
-            <main>
+            <main className="contenedor-principal">
                 <ListaNoticias />
             </main>
-            <footer>
-                <p>📰 Bloc de Noticias - Consumiendo JSONPlaceholder API</p>
+            <footer className="footer">
+                <p>📰 <strong>Bloc de Noticias</strong> — Consumiendo JSONPlaceholder API</p>
             </footer>
         </div>
     );
